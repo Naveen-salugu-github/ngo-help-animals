@@ -9,8 +9,8 @@ type SiteLogoProps = {
   className?: string
 }
 
-/** Source asset is 1024×1024; layout uses object-contain so the mark + wordmark scale clearly. */
-const LOGO_INTRINSIC = { width: 1024, height: 1024 }
+/** Cropped transparent mark (wordmark + tagline). Height classes below size it in the header and footer. */
+const LOGO_INTRINSIC = { width: 803, height: 797 }
 
 export function SiteLogo({ size = "header", className }: SiteLogoProps) {
   const isFooter = size === "footer"
